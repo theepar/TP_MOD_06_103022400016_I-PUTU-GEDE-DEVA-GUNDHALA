@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Kodingan\\VS\\TP_MOD_06_103022400016_I PUTU GEDE DEVA GUNDHALA\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{36DC260A-0686-4C67-B725-3FB8A088C8BC}|TP_MOD_06_103022400016_I PUTU GEDE DEVA GUNDHALA.csproj|d:\\kodingan\\vs\\tp_mod_06_103022400016_i putu gede deva gundhala\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36DC260A-0686-4C67-B725-3FB8A088C8BC}|TP_MOD_06_103022400016_I PUTU GEDE DEVA GUNDHALA.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{36DC260A-0686-4C67-B725-3FB8A088C8BC}|TP_MOD_06_103022400016_I PUTU GEDE DEVA GUNDHALA.csproj|d:\\kodingan\\vs\\tp_mod_06_103022400016_i putu gede deva gundhala\\sayamusictrack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{36DC260A-0686-4C67-B725-3FB8A088C8BC}|TP_MOD_06_103022400016_I PUTU GEDE DEVA GUNDHALA.csproj|solutionrelative:sayamusictrack.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SayaMusicTrack.cs",
+              "DocumentMoniker": "D:\\Kodingan\\VS\\TP_MOD_06_103022400016_I PUTU GEDE DEVA GUNDHALA\\SayaMusicTrack.cs",
+              "RelativeDocumentMoniker": "SayaMusicTrack.cs",
+              "ToolTip": "D:\\Kodingan\\VS\\TP_MOD_06_103022400016_I PUTU GEDE DEVA GUNDHALA\\SayaMusicTrack.cs",
+              "RelativeToolTip": "SayaMusicTrack.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T13:59:53.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Kodingan\\VS\\TP_MOD_06_103022400016_I PUTU GEDE DEVA GUNDHALA\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\Kodingan\\VS\\TP_MOD_06_103022400016_I PUTU GEDE DEVA GUNDHALA\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T13:58:03.551Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

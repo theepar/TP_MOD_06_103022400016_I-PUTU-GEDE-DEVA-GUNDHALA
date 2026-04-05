@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "TP_MOD_06_103022400016_I PUTU GEDE DEVA GUNDHALA/1.0.0": {
+        "runtime": {
+          "TP_MOD_06_103022400016_I PUTU GEDE DEVA GUNDHALA.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "TP_MOD_06_103022400016_I PUTU GEDE DEVA GUNDHALA/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
